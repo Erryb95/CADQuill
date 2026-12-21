@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open CADQuill
+    url: https://cadquill.com
+    about: The 2D and 3D CAD in your browser. For a drawing you cannot share in public, write to support@cadquill.com.
+  - name: Guides
+    url: https://cadquill.com/guides/
+    about: How-tos for common jobs with DWG, DXF and 3D files.
